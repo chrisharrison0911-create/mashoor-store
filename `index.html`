@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MASHOOR | Streetwear</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #111;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #c9f31d;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #c9f31d;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background:
+    linear-gradient(90deg, #111 15%, #1119),
+    url("https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=1400")
+    center/cover;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: clamp(65px, 10vw, 110px);
+    line-height: .9;
+    font-weight: 900;
+}
+
+.hero h1 span {
+    color: #c9f31d;
+}
+
+.hero p {
+    margin: 25px 0;
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.button {
+    display: inline-block;
+    background: #c9f31d;
+    color: black;
+    padding: 16px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.section {
+    padding: 75px 8%;
+}
+
+.section h2 {
+    font-size: 45px;
+    margin-bottom: 35px;
+    text-transform: uppercase;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.product {
+    background: #202020;
+    padding-bottom: 20px;
+}
+
+.product img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+}
+
+.product h3 {
+    padding: 15px 15px 8px;
+}
+
+.product p {
+    padding: 0 15px;
+    color: #c9f31d;
+}
+
+.about {
+    background: #c9f31d;
+    color: #111;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 55px;
+}
+
+.about p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+footer {
+    padding: 35px;
+    text-align: center;
+    background: #111;
+    color: #999;
+}
+
+footer span {
+    color: #c9f31d;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MASH<span>OOR</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>OWN YOUR<br><span>STYLE.</span></h1>
+
+        <p>
+            Streetwear for those who refuse to blend in.
+            Discover oversized fits, bold designs and everyday essentials.
+        </p>
+
+        <a href="#shop" class="button">Shop Collection →</a>
+    </div>
+</section>
+
+<section class="section" id="shop">
+    <h2>NEW COLLECTION</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700">
+            <h3>Classic Street Tee</h3>
+            <p>Rs. 2,490</p>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=700">
+            <h3>Oversized Hoodie</h3>
+            <p>Rs. 4,990</p>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=700">
+            <h3>Urban Essentials</h3>
+            <p>Rs. 2,790</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section about" id="about">
+    <h2>WEAR YOUR PRESENCE.</h2>
+
+    <p>
+        MASHOOR is more than fashion.
+        It's confidence, individuality and street culture.
+        Be different. Be bold. Be MASHOOR.
+    </p>
+</section>
+
+<footer id="contact">
+    <h2>MASH<span>OOR</span></h2>
+    <p>Streetwear with attitude.</p>
+    <p>Pakistan | © 2026 MASHOOR</p>
+</footer>
+
+</body>
+</html>
