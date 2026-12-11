@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MASHOOR | Streetwear</title>
+
+<title>MASHOOR | Streetwear Culture</title>
 
 <style>
 * {
@@ -12,8 +13,10 @@
     box-sizing: border-box;
 }
 
+html { scroll-behavior: smooth; }
+
 body {
-    background: #111;
+    background: #090909;
     color: white;
     font-family: Arial, sans-serif;
 }
@@ -22,152 +25,211 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 25px 8%;
-    background: #111;
+    padding: 22px 7%;
+    border-bottom: 1px solid #252525;
 }
 
 .logo {
-    font-size: 32px;
+    font-size: 30px;
     font-weight: 900;
-    letter-spacing: 3px;
+    letter-spacing: 5px;
 }
 
-.logo span {
-    color: #c9f31d;
-}
+.logo span { color: #c9f31d; }
 
 nav a {
     color: white;
     text-decoration: none;
     margin-left: 25px;
-    font-size: 13px;
-    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
 }
 
-nav a:hover {
-    color: #c9f31d;
-}
+nav a:hover { color: #c9f31d; }
 
 .hero {
-    min-height: 570px;
+    min-height: 620px;
     display: flex;
     align-items: center;
-    padding: 60px 10%;
+    padding: 70px 9%;
     background:
-    linear-gradient(90deg, #111 15%, #1119),
-    url("https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=1400")
+    linear-gradient(90deg, #080808 5%, #08080899 65%, transparent),
+    url("https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=1600")
     center/cover;
 }
 
-.hero-content {
-    max-width: 550px;
+.hero-content { max-width: 600px; }
+
+.tag {
+    color: #c9f31d;
+    letter-spacing: 5px;
+    font-size: 12px;
 }
 
 .hero h1 {
-    font-size: clamp(65px, 10vw, 110px);
+    font-size: clamp(65px, 10vw, 115px);
     line-height: .9;
     font-weight: 900;
+    margin: 25px 0;
 }
 
-.hero h1 span {
-    color: #c9f31d;
-}
+.hero h1 span { color: #c9f31d; }
 
 .hero p {
-    margin: 25px 0;
     color: #ccc;
-    line-height: 1.7;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 420px;
 }
 
 .button {
     display: inline-block;
     background: #c9f31d;
     color: black;
-    padding: 16px 28px;
     text-decoration: none;
-    font-weight: bold;
-    text-transform: uppercase;
+    padding: 16px 27px;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    border: none;
+}
+
+.button:hover {
+    background: white;
 }
 
 .section {
-    padding: 75px 8%;
+    padding: 85px 8%;
 }
 
-.section h2 {
-    font-size: 45px;
-    margin-bottom: 35px;
-    text-transform: uppercase;
+.heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.heading p {
+    color: #c9f31d;
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+.heading h2 {
+    font-size: 43px;
+    margin-top: 12px;
 }
 
 .products {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+    gap: 25px;
 }
 
 .product {
-    background: #202020;
-    padding-bottom: 20px;
+    background: #171717;
+    padding-bottom: 22px;
+    transition: .3s;
+}
+
+.product:hover {
+    transform: translateY(-6px);
 }
 
 .product img {
     width: 100%;
-    height: 330px;
+    height: 340px;
     object-fit: cover;
 }
 
 .product h3 {
-    padding: 15px 15px 8px;
+    font-size: 17px;
+    padding: 20px 18px 10px;
 }
 
 .product p {
-    padding: 0 15px;
     color: #c9f31d;
+    padding: 0 18px 20px;
+    font-size: 13px;
 }
 
-.about {
-    background: #c9f31d;
-    color: #111;
+.product .button {
+    margin-left: 18px;
+}
+
+.banner {
     text-align: center;
+    background: #c9f31d;
+    color: black;
+    padding: 85px 20px;
 }
 
-.about h2 {
-    font-size: 55px;
+.banner h2 {
+    font-size: clamp(35px, 6vw, 65px);
+    font-weight: 900;
 }
 
-.about p {
-    max-width: 600px;
-    margin: auto;
-    line-height: 1.8;
+.banner p {
+    margin: 18px auto 25px;
+    max-width: 500px;
+    line-height: 1.7;
+}
+
+.banner .button {
+    background: black;
+    color: white;
 }
 
 footer {
-    padding: 35px;
     text-align: center;
-    background: #111;
+    padding: 45px 20px;
+    background: #101010;
+}
+
+footer p {
     color: #999;
+    margin-top: 12px;
+    font-size: 13px;
 }
 
-footer span {
+footer a {
     color: #c9f31d;
+    text-decoration: none;
 }
 
-@media(max-width:700px) {
+.whatsapp {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    background: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 10;
+}
+
+@media(max-width:750px) {
     header {
         flex-direction: column;
         gap: 20px;
     }
 
     nav a {
-        margin: 8px;
+        margin: 0 7px;
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 500px;
+        background-position: center;
     }
 
     .products {
         grid-template-columns: 1fr;
     }
 
-    .hero {
-        min-height: 480px;
+    .product img {
+        height: 380px;
     }
 }
 </style>
@@ -179,70 +241,100 @@ footer span {
     <div class="logo">MASH<span>OOR</span></div>
 
     <nav>
-        <a href="#home">Home</a>
-        <a href="#shop">Shop</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+        <a href="#home">HOME</a>
+        <a href="#shop">COLLECTION</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
     </nav>
 </header>
 
 <section class="hero" id="home">
     <div class="hero-content">
+        <p class="tag">WELCOME TO THE STREET CULTURE</p>
+
         <h1>OWN YOUR<br><span>STYLE.</span></h1>
 
         <p>
-            Streetwear for those who refuse to blend in.
-            Discover oversized fits, bold designs and everyday essentials.
+            Not made to fit in. Made to stand out.
+            Discover the new generation of streetwear
+            with MASHOOR.
         </p>
 
-        <a href="#shop" class="button">Shop Collection →</a>
+        <a href="#shop" class="button">EXPLORE COLLECTION →</a>
     </div>
 </section>
 
 <section class="section" id="shop">
-    <h2>NEW COLLECTION</h2>
+
+    <div class="heading">
+        <p>THE NEW DROP</p>
+        <h2>OUR COLLECTION</h2>
+    </div>
 
     <div class="products">
 
         <div class="product">
             <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700">
-            <h3>Classic Street Tee</h3>
-            <p>Rs. 2,490</p>
-<a class="button" href="https://wa.me/923264928088?text=Hi%20MASHOOR,%20I%20want%20to%20order%20Classic%20Street%20Tee" target="_blank">ORDER NOW</a>
+            <h3>OVERSIZED T-SHIRTS</h3>
+            <p>PRICE: COMING SOON</p>
+            <a class="button" href="https://wa.me/923264928088?text=I%20want%20Oversized%20T-shirts">ORDER NOW</a>
         </div>
 
         <div class="product">
             <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=700">
-            <h3>Oversized Hoodie</h3>
-            <p>Rs. 4,990</p>
-<a class="button" href="https://wa.me/923264928088?text=Hi%20MASHOOR,%20I%20want%20to%20order%20Oversized%20Hoodie" target="_blank">ORDER NOW</a>
+            <h3>HOODIES</h3>
+            <p>PRICE: COMING SOON</p>
+            <a class="button" href="https://wa.me/923264928088?text=I%20want%20Hoodies">ORDER NOW</a>
         </div>
 
         <div class="product">
-            <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=700">
-            <h3>Urban Essentials</h3>
-            <p>Rs. 2,790</p>
-<a class="button" href="https://wa.me/923264928088?text=Hi%20MASHOOR,%20I%20want%20to%20order%20Urban%20Essentials" target="_blank">ORDER NOW</a>
+            <img src="https://images.unsplash.com/photo-1511196044526-5cb3bcb7071b?w=700">
+            <h3>CARGO PANTS</h3>
+            <p>PRICE: COMING SOON</p>
+            <a class="button" href="https://wa.me/923264928088?text=I%20want%20Cargo%20Pants">ORDER NOW</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1578681994506-b8f463449011?w=700">
+            <h3>SWEATSHIRTS</h3>
+            <p>PRICE: COMING SOON</p>
+            <a class="button" href="https://wa.me/923264928088?text=I%20want%20Sweatshirts">ORDER NOW</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=700">
+            <h3>CAPS</h3>
+            <p>PRICE: COMING SOON</p>
+            <a class="button" href="https://wa.me/923264928088?text=I%20want%20Caps">ORDER NOW</a>
         </div>
 
     </div>
 </section>
 
-<section class="section about" id="about">
+<section class="banner" id="about">
     <h2>WEAR YOUR PRESENCE.</h2>
-
     <p>
-        MASHOOR is more than fashion.
+        MASHOOR is not just clothing.
         It's confidence, individuality and street culture.
-        Be different. Be bold. Be MASHOOR.
+        Be bold. Be different.
     </p>
+    <a href="https://wa.me/923264928088" class="button">
+        CONTACT US
+    </a>
 </section>
 
 <footer id="contact">
-    <h2>MASH<span>OOR</span></h2>
-    <p>Streetwear with attitude.</p>
-    <p>Pakistan | © 2026 MASHOOR</p>
+    <div class="logo">MASH<span>OOR</span></div>
+    <p>STREETWEAR WITH ATTITUDE.</p>
+    <p>PAKISTAN | © 2026 MASHOOR</p>
+    <p>WhatsApp: +92 326 4928088</p>
 </footer>
+
+<a class="whatsapp"
+href="https://wa.me/923264928088"
+target="_blank">
+    WhatsApp Us
+</a>
 
 </body>
 </html>
